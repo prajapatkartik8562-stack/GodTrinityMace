@@ -1,0 +1,15 @@
+name: GodTrinityMace
+version: 1.0.0
+main: com.samrat.godtrinity.GodTrinityMace
+api-version: '1.21.11'
+author: Samrat
+description: A cosmetic three-form celestial relic with particles and sound effects.
+commands:
+  godtrinity:
+    description: Gives the God Trinity cosmetic relic.
+    usage: /godtrinity give [player]
+    permission: godtrinity.admin
+permissions:
+  godtrinity.admin:
+    description: Allows giving the God Trinity relic.
+    default: op
